@@ -8,177 +8,6 @@ El objeto del presente proyecto consiste en optimizar los procesos operativos de
 
 El presente proyecto contempla el desarrollo del Sistema de Gestión Integral MASCOTIN (SGI MASCOTIN), una solución tecnológica empresarial diseñada específicamente para optimizar las operaciones comerciales de tiendas especializadas en productos para mascotas. El sistema se estructura como una plataforma dual compuesta por dos aplicaciones web interconectadas pero funcionalmente diferenciadas: la primera constituye un módulo administrativo integral que proporciona capacidades avanzadas de gestión de inventario y planificación automatizada de reposición de stock, destinado exclusivamente para el uso del administrador de la tienda; la segunda representa una plataforma de comercio electrónico orientada al cliente final, que facilita la selección y compra de productos, la generación y descarga de comprobantes de pago en formato digital, así como la gestión completa de perfiles personalizados de mascotas. El SGI MASCOTIN opera como un sistema autónomo y autocontenido, diseñado para funcionar de manera independiente sin requerir integraciones con sistemas externos, pasarelas de pago de terceros o plataformas de comercio electrónico adicionales, garantizando así un control total sobre los procesos operativos y la información empresarial crítica.
 
-### Roles del Sistema
-
-El sistema está diseñado para atender dos roles principales de usuarios. El **Administrador** cuenta con acceso completo a las funcionalidades de gestión operativa, mientras que el **Cliente** dispone de herramientas específicas para la adquisición de productos y gestión de información personal.
-
-### Estructura del Inventario
-
-El inventario se organiza en tres categorías principales que abarcan la totalidad de productos disponibles en la tienda de mascotas:
-
-- **Alimentos**: Productos nutricionales para el consumo de las mascotas
-- **Accesorios**: Artículos complementarios para el cuidado y entretenimiento
-- **Insumos Veterinarios**: Productos farmacéuticos y de salud animal
-
-#### Subcategorización de Accesorios
-
-Los accesorios se clasifican en tres tipos específicos:
-
-- **Juguetes**: Artículos de entretenimiento y estimulación
-- **Artículos de aseo**: Productos para higiene y cuidado personal
-- **Ropa**: Prendas y accesorios de vestimenta para mascotas
-
-#### Subcategorización de Insumos Veterinarios
-
-Los insumos veterinarios se clasifican en tres tipos específicos según su función terapéutica:
-
-- **Antiparasitarios**: Productos destinados a la prevención y tratamiento de parásitos internos y externos
-- **Vitaminas**: Suplementos nutricionales para el fortalecimiento del sistema inmunológico y salud general
-- **Probióticos**: Microorganismos beneficiosos para el equilibrio de la flora intestinal y digestión
-
-### Atributos Comunes de Productos
-
-Todos los productos del sistema comparten un conjunto estandarizado de atributos básicos:
-
-- **Código de producto (SKU)**: Identificador único alfanumérico
-- **Nombre**: Denominación comercial del producto
-- **Precio de venta**: Valor unitario expresado en dólares estadounidenses (USD)
-- **Descuento**: Valor decimal que se almacena en formato 0.00-1.00 y se presenta como porcentaje (ejemplo: 0.15 se muestra como 15%)
-- **Costo de compra**: Valor de adquisición unitario en dólares estadounidenses (USD)
-- **Fabricante**: Empresa productora del artículo
-- **Marca**: Identificación comercial asociada al fabricante correspondiente
-- **Categoría**: Clasificación principal (Alimento, Accesorio, Insumo Veterinario)
-
-#### Información de Segmentación por Mascota
-
-Cada producto incluye especificaciones dirigidas a características específicas de las mascotas:
-
-- **Especie**: Perro, Gato, Ave o Todas las especies
-- **Edad**: Cachorro, Adulto o Todas las edades
-- **Raza**: Clasificación por tamaño según tabla de referencia o Todas las razas
-
-##### Tabla de Referencia de Clasificación por Tamaño de Raza
-
-| Clasificación | Rango de Peso |
-|---------------|---------------|
-| Pequeña | 0 - 10 kg |
-| Mediana | 10 - 25 kg |
-| Grande | Más de 25 kg |
-
-### Atributos Específicos por Categoría
-
-#### Alimentos
-
-Los productos alimenticios incorporan atributos especializados adicionales:
-
-- **Tipo**: Clasificación nutricional (Básica o Premium)
-- **Información del contenedor**:
-  - **Tipo**: Rígido, Flexible o Especializado (Véase Anexo 1)
-  - **Contenido NETO**: Cantidad expresada en kilogramos (kg)
-
-#### Accesorios
-
-Los accesorios incluyen únicamente la siguiente especificación adicional:
-
-- **Tipo**: Juguete, Artículo de Aseo o Ropa
-
-#### Insumos Veterinarios
-
-Los productos veterinarios requieren atributos específicos para su correcta identificación:
-
-- **Tipo**: Antiparasitario, Vitaminas o Probióticos
-- **Información del contenedor**:
-  - **Tipo**: Farmacéutico, Sólidos o Especializados
-  - **Contenido NETO**: Cantidad expresada en las siguientes unidades:
-    - Gramos (gr)
-    - Mililitros (ml)
-    - Miligramos (mg)
-    - Unidades (u)
-    - Comprimidos (comp)
-    - Dosis
-
-### Funcionalidades del Aplicativo de Gestión de Inventario
-
-El sistema de gestión administrativa proporciona las siguientes capacidades operativas:
-
-- **Operaciones CRUD**: Crear, Modificar, Visualizar y Eliminar productos del inventario
-- **Plan de reposición**: Generación automatizada basada en análisis de demanda y costos
-- **Sistema de filtrado y ordenamiento**: Clasificación de productos según criterios específicos
-- **Análisis de demanda**: Evaluación de unidades vendidas en períodos de 30 días
-
-El sistema no incluye gestión de proveedores, enfocándose exclusivamente en la administración directa del inventario.
-
-#### Proceso del Plan de Reposición
-
-##### Inicialización del Sistema
-- Crear lista vacía para plan de reposición
-- Inicializar contador de costo total en 0 (USD)
-- Definir presupuesto máximo disponible en dólares estadounidenses
-
-##### Análisis de Productos
-Para cada producto en inventario se ejecutan los siguientes cálculos:
-- Calcular ventas diarias promedio (ventas últimos 30 días ÷ 30)
-- Determinar stock óptimo (ventas diarias × 7 días)
-- Calcular stock de seguridad (ventas diarias × 2 días)
-
-##### Evaluación de Necesidad de Reposición
-- Identificar productos con stock bajo (< 25% del stock óptimo)
-- Excluir productos sin ventas en los últimos 30 días
-- Calcular cantidad base a reponer: (stock óptimo + stock seguridad) - stock actual
-
-##### Ajuste por Demanda
-- **Alta demanda** (>10 unidades/día): Aumentar cantidad 20%
-- **Baja demanda** (<1 unidad/día): Reducir cantidad 50%
-- Redondear cantidad resultante a número entero
-
-##### Verificación de Presupuesto
-- Calcular costo estimado (cantidad × costo unitario promedio)
-- Si costo total + costo estimado ≤ presupuesto: Incluir producto en plan
-- Si excede presupuesto y es producto de alta demanda: Notificar como producto crítico
-
-##### Detección de Excesos
-- Identificar productos con stock > 2 × stock óptimo
-- Generar alerta de exceso de inventario para optimización
-
-##### Generación del Plan Final
-El sistema produce:
-- Lista detallada de productos a reponer con cantidades y costos en USD
-- Resumen de presupuesto utilizado vs disponible
-- Alertas de productos críticos no reponibles por limitación presupuestaria
-- Alertas de excesos de stock para revisión administrativa
-
-### Funcionalidades del Aplicativo de Compra
-
-La plataforma de compras ofrece dos módulos principales de funcionalidad:
-
-#### Módulo de Compras
-
-1. **Selección y gestión de productos**: Capacidad CRUD completa para el carrito de compras
-2. **Proceso de compra**: Finalización de transacciones en dólares estadounidenses (USD)
-3. **Comprobante de pago**: Visualización y descarga en formato PDF
-
-### Módulo de Gestión de Mascotas
-
-Los clientes disponen de funcionalidades CRUD completas para la administración de perfiles de sus mascotas, permitiendo personalizar la experiencia de compra según las características específicas de cada animal.
-
-#### Información de Perfil de Mascota
-
-Cada perfil de mascota registrado en el sistema incluye los siguientes datos:
-
-- *Foto*: Imagen opcional de la mascota para personalización del perfil
-- *Nombre*: Denominación específica de la mascota
-- *Especie*: Clasificación según las opciones predefinidas (Perro, Gato, Ave)
-- *Raza*: Categorización por tamaño basada en la tabla de referencia establecida (Pequeña, Mediana, Grande)
-- *Edad*: Información sobre la etapa de vida de la mascota (Cachorro, Adulto)
-
-### Limitaciones del Sistema
-
-El sistema opera de manera independiente sin contemplar las siguientes integraciones:
-
-- **Plataformas externas**: No incluye conectividad con sistemas de terceros
-- **Pasarelas de pago**: Procesamiento interno de transacciones sin servicios externos
-- **Múltiples monedas**: Opera exclusivamente con dólares estadounidenses (USD)
-
 ---
 
 ## Actores
@@ -207,6 +36,14 @@ El sistema opera de manera independiente sin contemplar las siguientes integraci
 | mg | Miligramos - Unidad de medida de masa para productos farmacéuticos |
 | u | Unidades - Cantidad discreta de productos |
 | comp | Comprimidos - Unidad de medida para tabletas farmacéuticas |
+| IEEE830 | Estándar del Instituto de Ingenieros Eléctricos y Electrónicos para especificación de requisitos de software |
+| RUP | Rational Unified Process - Metodología de desarrollo de software basada en casos de uso e iteraciones |
+| OpenXava | Framework de desarrollo de aplicaciones empresariales Java basado en anotaciones y arquitectura MVC |
+| UI | User Interface - Interfaz de usuario, elementos visuales e interactivos de una aplicación |
+| UX | User Experience - Experiencia de usuario, percepción y respuesta del usuario al interactuar con un sistema |
+| RF | Requisito Funcional - Especificación de una función o servicio que debe proporcionar el sistema |
+| RNF | Requisito No Funcional - Restricción o criterio de calidad que debe cumplir el sistema |
+| QA | Quality Assurance - Aseguramiento de la calidad, proceso sistemático de verificación y validación de software |
 
 ---
 
@@ -257,3 +94,5 @@ El sistema opera de manera independiente sin contemplar las siguientes integraci
 - **Envases dosificadores**: Para antiparasitarios con aplicadores precisos
 
 ---
+
+
