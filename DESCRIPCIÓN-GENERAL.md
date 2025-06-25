@@ -46,3 +46,43 @@ Esta aplicación está orientada hacia los clientes finales, proporcionando una 
 | **Habilidades**     | - Competencia en navegación web y aplicaciones móviles  <br> - Conocimiento básico sobre cuidado y necesidades de mascotas  <br> - Capacidad de toma de decisiones de compra independiente |
 | **Actividades**     | - Búsqueda y selección de productos para mascotas  <br> - Gestión de información personal y perfiles de mascotas  <br> - Realización de compras y seguimiento de transacciones  <br> - Consulta de catálogo de productos y comparación de opciones |
 
+---
+
+## Restricciones
+
+### Restricciones de Integración
+
+#### Conectividad con Sistemas Externos
+El sistema MASCOTIN SGI opera como una solución completamente autónoma, sin capacidad de conectividad con plataformas externas o sistemas de terceros. Esta restricción implica que todas las funcionalidades deben ser desarrolladas internamente, eliminando dependencias de APIs, servicios web o integraciones con software complementario.
+
+#### Procesamiento de Pagos
+El sistema implementa un procesamiento interno de transacciones financieras sin integración con pasarelas de pago externas. Esta limitación requiere que todas las operaciones comerciales sean gestionadas mediante funcionalidades propias del sistema, sin conexión a servicios de procesamiento de pagos de terceros como PayPal, Stripe o similares.
+
+#### Gestión Monetaria
+La aplicación opera exclusivamente con dólares estadounidenses (USD) como moneda única para todas las transacciones. No se contempla soporte para múltiples divisas, conversiones de moneda o localización financiera internacional.
+
+### Restricciones Tecnológicas
+
+#### Plataforma de Desarrollo
+El desarrollo del sistema está condicionado al uso del framework OpenXava, seleccionado por su capacidad de acelerar el tiempo de comercialización (Time To Market) y reducir la complejidad del desarrollo de aplicaciones empresariales.
+
+#### Lenguaje de Programación
+La implementación se realizará exclusivamente en lenguaje Java, utilizando específicamente la versión Java 11 como estándar de desarrollo. Esta restricción determina la arquitectura del sistema y las librerías disponibles para su construcción.
+
+#### Infraestructura de Base de Datos
+El sistema de gestión de base de datos estará limitado a MySQL como único motor de almacenamiento, requiriendo que toda la persistencia de datos sea diseñada considerando las capacidades y limitaciones específicas de esta tecnología.
+
+## Restricciones de Infraestructura
+
+### Sistema Operativo
+La operación del sistema está restringida exclusivamente al sistema operativo Windows, sin contemplar compatibilidad multiplataforma o soporte para sistemas operativos alternativos como Linux o macOS.
+
+### Restricciones de Seguridad
+
+#### Implementación de Seguridad Básica
+El sistema debe cumplir con estándares mínimos de seguridad mediante la implementación obligatoria de herramientas de análisis estático de código. Estas herramientas deben identificar y reportar vulnerabilidades potenciales durante el proceso de desarrollo, garantizando que el código fuente cumpla con prácticas básicas de seguridad antes de su despliegue en producción.
+
+#### Limitaciones de Seguridad Avanzada
+Debido a las restricciones presupuestarias y de recursos, el sistema no implementará medidas de seguridad avanzadas como autenticación multifactor, cifrado de extremo a extremo o sistemas de detección de intrusos en tiempo real.
+
+---
