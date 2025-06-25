@@ -72,9 +72,9 @@ La implementación se realizará exclusivamente en lenguaje Java, utilizando esp
 #### Infraestructura de Base de Datos
 El sistema de gestión de base de datos estará limitado a MySQL como único motor de almacenamiento, requiriendo que toda la persistencia de datos sea diseñada considerando las capacidades y limitaciones específicas de esta tecnología.
 
-## Restricciones de Infraestructura
+### Restricciones de Infraestructura
 
-### Sistema Operativo
+#### Sistema Operativo
 La operación del sistema está restringida exclusivamente al sistema operativo Windows, sin contemplar compatibilidad multiplataforma o soporte para sistemas operativos alternativos como Linux o macOS.
 
 ### Restricciones de Seguridad
