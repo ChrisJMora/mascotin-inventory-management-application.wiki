@@ -2,6 +2,8 @@
 
 SGI MASCOTIN constituye un sistema independiente y autónomo diseñado para operar de manera integral sin requerir conectividad con sistemas externos. Esta configuración responde a la realidad operativa de la organización, la cual no cuenta actualmente con infraestructura de sistemas preexistentes que demanden integración. Como estrategia de implementación inicial, se ha desarrollado una solución autocontenida que centraliza las funcionalidades críticas del negocio a través de sus dos aplicaciones principales: Gestión de Inventario y Compra de productos. Esta arquitectura autónoma garantiza la operatividad completa del sistema desde su puesta en marcha, eliminando dependencias tecnológicas externas y proporcionando a la empresa una plataforma robusta y funcional que satisface integralmente sus necesidades de gestión empresarial en esta fase inicial de digitalización.
 
+---
+
 ## Funcionalidades del producto
 
 ### Aplicación de Gestión de Inventario
@@ -23,3 +25,24 @@ Esta aplicación está orientada hacia los clientes finales, proporcionando una 
 **Gestión de Perfiles de Mascotas**: Permite a los clientes registrar y administrar información detallada de sus mascotas, incluyendo fotografías, datos de identificación y características específicas. Esta funcionalidad personaliza la experiencia de compra al mostrar productos relevantes según las necesidades particulares de cada mascota.
 
 ---
+
+## Características de los usuarios
+
+### Usuario Administrativo
+
+| Campo             | Descripción                                                                                                                                                      |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Tipo de usuario** | Administrador de tienda de mascotas                                                                                                                              |
+| **Formación**       | Nivel educativo medio o superior, idealmente con experiencia en administración o gestión empresarial                                                            |
+| **Habilidades**     | - Manejo de herramientas básicas de administración y contabilidad  <br> - Experiencia previa en supervisión de inventarios y procesos de venta  <br> - Competencias para interpretar reportes financieros y estadísticas |
+| **Actividades**     | - Gestión de inventarios (entrada, salida, actualización de productos)  <br> - Supervisión del proceso de ventas  <br> - Coordinación de abastecimiento con proveedores  <br> - Análisis de reportes de ventas y estado financiero |
+
+### Usuario Cliente
+
+| Campo             | Descripción                                                                                                                                                      |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Tipo de usuario** | Cliente habitual de tienda de mascotas                                                                                                                           |
+| **Formación**       | Usuario general con educación básica, familiarizado con el uso de tecnología digital                                                                             |
+| **Habilidades**     | - Competencia en navegación web y aplicaciones móviles  <br> - Conocimiento básico sobre cuidado y necesidades de mascotas  <br> - Capacidad de toma de decisiones de compra independiente |
+| **Actividades**     | - Búsqueda y selección de productos para mascotas  <br> - Gestión de información personal y perfiles de mascotas  <br> - Realización de compras y seguimiento de transacciones  <br> - Consulta de catálogo de productos y comparación de opciones |
+
