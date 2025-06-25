@@ -6,6 +6,8 @@ El proyecto tiene como objeto desarrollar un sistema de gestión integral destin
 
 ## Alcance
 
+El presente proyecto contempla el desarrollo del Sistema de Gestión Integral MASCOTIN (SGI MASCOTIN), una solución tecnológica empresarial diseñada específicamente para optimizar las operaciones comerciales de tiendas especializadas en productos para mascotas. El sistema se estructura como una plataforma dual compuesta por dos aplicaciones web interconectadas pero funcionalmente diferenciadas: la primera constituye un módulo administrativo integral que proporciona capacidades avanzadas de gestión de inventario y planificación automatizada de reposición de stock, destinado exclusivamente para el uso del administrador de la tienda; la segunda representa una plataforma de comercio electrónico orientada al cliente final, que facilita la selección y compra de productos, la generación y descarga de comprobantes de pago en formato digital, así como la gestión completa de perfiles personalizados de mascotas. El SGI MASCOTIN opera como un sistema autónomo y autocontenido, diseñado para funcionar de manera independiente sin requerir integraciones con sistemas externos, pasarelas de pago de terceros o plataformas de comercio electrónico adicionales, garantizando así un control total sobre los procesos operativos y la información empresarial crítica.
+
 ### Roles del Sistema
 
 El sistema está diseñado para atender dos roles principales de usuarios. El **Administrador** cuenta con acceso completo a las funcionalidades de gestión operativa, mientras que el **Cliente** dispone de herramientas específicas para la adquisición de productos y gestión de información personal.
