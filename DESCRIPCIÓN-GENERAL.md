@@ -168,3 +168,41 @@ El sistema opera de manera independiente sin contemplar las siguientes integraci
 - **Plataformas externas**: No incluye conectividad con sistemas de terceros
 - **Pasarelas de pago**: Procesamiento interno de transacciones sin servicios externos
 - **Múltiples monedas**: Opera exclusivamente con dólares estadounidenses (USD)
+
+## Anexos
+
+### Anexo 1: Contenedores para Alimentos
+
+#### Rígidos
+- **Latas metálicas**: Para alimentos húmedos con conservación prolongada
+- **Contenedores de plástico**: Para snacks y alimentos especializados
+- **Sacos de polipropileno**: Para grandes volúmenes de alimento seco
+
+#### Flexibles
+- **Bolsas de papel laminado**: Para alimentos secos con recubrimiento preservante
+- **Pouches sellados**: Para porciones individuales de alimento húmedo
+- **Bolsas resellables**: Con cierre hermético tipo zip
+
+#### Especializados
+- **Dispensadores**: Para dosificación controlada de alimentos líquidos
+- **Envases tetra pack**: Para productos líquidos especiales
+- **Contenedores biodegradables**: Alternativas ecológicas compostables
+
+### Anexo 2: Contenedores para Insumos Veterinarios
+
+#### Farmacéuticos
+- **Viales de vidrio**: Para medicamentos inyectables y vacunas estériles
+- **Ampollas**: Para dosis únicas de medicamentos líquidos
+- **Frascos gotero**: Para medicamentos oftálmicos y nasales
+
+#### Sólidos
+- **Frascos de polietileno**: Para tabletas y cápsulas con tapas de seguridad
+- **Blísters**: Empaques termoformados para preservación individual
+- **Sobres de aluminio**: Para polvos con protección contra humedad
+
+#### Especializados
+- **Frascos ámbar**: Para productos fotosensibles con protección UV
+- **Aerosoles presurizados**: Para sprays antisépticos de aplicación tópica
+- **Envases dosificadores**: Para antiparasitarios con aplicadores precisos
+
+---
