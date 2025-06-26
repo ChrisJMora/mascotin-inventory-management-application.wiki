@@ -161,14 +161,6 @@ Cada perfil de mascota registrado en el sistema incluye los siguientes datos:
 - *Raza*: Categorización por tamaño basada en la tabla de referencia establecida (Pequeña, Mediana, Grande)
 - *Edad*: Información sobre la etapa de vida de la mascota (Cachorro, Adulto)
 
-### Limitaciones del Sistema
-
-El sistema opera de manera independiente sin contemplar las siguientes integraciones:
-
-- **Plataformas externas**: No incluye conectividad con sistemas de terceros
-- **Pasarelas de pago**: Procesamiento interno de transacciones sin servicios externos
-- **Múltiples monedas**: Opera exclusivamente con dólares estadounidenses (USD)
-
 ## Anexos
 
 ### Anexo 1: Contenedores para Alimentos
